@@ -1,0 +1,446 @@
+/* PALET WARNA MOODY EDITORIAL (INSPIRASI NOIRE) */
+:root {
+    --noire-black: #0f0f0e;
+    --noire-charcoal: #181816;
+    --noire-taupe: #9c9a8e;
+    --noire-cream: #f4f1ea;
+    --noire-white: #ffffff;
+    --noire-border: rgba(255, 255, 255, 0.25);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--noire-black);
+    color: var(--noire-white);
+    overflow-x: hidden;
+}
+
+/* TIPOGRAFI EDITORIAL */
+.noire-brand,
+.noire-hero-title,
+.noire-section-title,
+.noire-card-heading,
+.noire-quote-text,
+.noire-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+}
+
+.noire-kicker {
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #b8b5a8;
+    font-weight: 500;
+}
+
+/* NAVBAR HITAM PEKAT */
+.noire-navbar {
+    background-color: var(--noire-black);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.noire-brand {
+    font-size: 1.35rem;
+    letter-spacing: 6px;
+    color: var(--noire-white) !important;
+}
+
+.noire-nav-links .nav-link,
+.noire-link-btn {
+    font-size: 0.65rem;
+    letter-spacing: 2.2px;
+    color: rgba(255, 255, 255, 0.85) !important;
+    transition: color 0.3s ease;
+}
+
+.noire-nav-links .nav-link:hover,
+.noire-link-btn:hover {
+    color: var(--noire-taupe) !important;
+}
+
+.noire-greeting {
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+    color: var(--noire-cream);
+}
+
+/* BUTANG KOTAK EDITORIAL (SHARP RECTANGULAR BUTTONS) */
+.btn-noire-box {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: var(--noire-white) !important;
+    background: transparent;
+    border-radius: 0;
+    font-size: 0.65rem;
+    letter-spacing: 2.5px;
+    padding: 0.55rem 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.btn-noire-box:hover {
+    background-color: var(--noire-white);
+    color: var(--noire-black) !important;
+}
+
+.btn-noire-solid {
+    background-color: var(--noire-cream);
+    color: var(--noire-black) !important;
+    border: 1px solid var(--noire-cream);
+    border-radius: 0;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-noire-solid:hover {
+    background-color: transparent;
+    color: var(--noire-white) !important;
+}
+
+.btn-noire-dark-solid {
+    background-color: var(--noire-black);
+    color: var(--noire-white) !important;
+    border: 1px solid var(--noire-black);
+    border-radius: 0;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    transition: all 0.3s ease;
+}
+
+.btn-noire-dark-solid:hover {
+    background-color: #2b2b28;
+}
+
+/* HERO SPLIT-SCREEN */
+.noire-hero {
+    height: 78vh;
+    min-height: 500px;
+    background-color: var(--noire-black);
+}
+
+.hero-split-left {
+    background: linear-gradient(rgba(15, 15, 14, 0.45), rgba(15, 15, 14, 0.55)),
+                url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
+    height: 100%;
+    filter: sepia(18%) contrast(95%);
+}
+
+.hero-split-right {
+    background: linear-gradient(rgba(15, 15, 14, 0.45), rgba(15, 15, 14, 0.55)),
+                url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
+    height: 100%;
+    filter: grayscale(85%) contrast(105%);
+}
+
+.hairline-vertical {
+    position: absolute;
+    top: 8%;
+    bottom: 8%;
+    right: 6%;
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.35);
+    z-index: 2;
+}
+
+.hero-overlay-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 780px;
+    z-index: 3;
+}
+
+.noire-hero-title {
+    font-size: clamp(1.9rem, 4vw, 3.1rem);
+    line-height: 1.25;
+    letter-spacing: 3px;
+    color: var(--noire-white);
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* SEKSYEN GALLERY WARM TAUPE (#9C9A8E) */
+.noire-taupe-section {
+    background-color: var(--noire-taupe);
+}
+
+.giant-watermark-text {
+    position: absolute;
+    top: 15px;
+    left: -10px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(6rem, 18vw, 15rem);
+    line-height: 0.85;
+    color: rgba(255, 255, 255, 0.16);
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+}
+
+.noire-section-title {
+    font-size: 2.3rem;
+    letter-spacing: 1px;
+}
+
+.noire-bg-card {
+    cursor: pointer;
+    padding: 10px;
+    border: 1px solid transparent;
+    transition: all 0.35s ease;
+}
+
+.noire-bg-card:hover {
+    background-color: rgba(15, 15, 14, 0.15);
+}
+
+.noire-bg-card.selected {
+    border: 1px solid var(--noire-white);
+    background-color: rgba(15, 15, 14, 0.28);
+}
+
+.noire-img-box {
+    overflow: hidden;
+    height: 240px;
+}
+
+.noire-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: contrast(96%) sepia(10%);
+    transition: transform 0.5s ease;
+}
+
+.noire-bg-card:hover .noire-img-box img {
+    transform: scale(1.05);
+}
+
+.noire-card-heading {
+    font-size: 1.45rem;
+    color: var(--noire-white);
+}
+
+.noire-price-tag {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    padding: 2px 8px;
+    color: var(--noire-white);
+}
+
+.noire-sub-link {
+    font-size: 0.68rem;
+    letter-spacing: 3px;
+    color: var(--noire-white);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+    padding-bottom: 4px;
+}
+
+/* QUOTE BANNER GELAP */
+.noire-quote-banner {
+    background: linear-gradient(rgba(15, 15, 14, 0.72), rgba(15, 15, 14, 0.78)),
+                url('https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+    min-height: 320px;
+}
+
+.hairline-vertical-left {
+    position: absolute;
+    top: 12%;
+    bottom: 12%;
+    left: 6%;
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.noire-quote-text {
+    font-size: clamp(1.5rem, 3.2vw, 2.3rem);
+    letter-spacing: 2px;
+    color: var(--noire-white);
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* PAKEJ & ULASAN (DARK SECTION) */
+.noire-dark-section {
+    background-color: var(--noire-black);
+}
+
+.noire-pkg-box {
+    background-color: var(--noire-charcoal);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.noire-pkg-box:hover {
+    border-color: var(--noire-taupe);
+    transform: translateY(-4px);
+}
+
+.featured-pkg-box {
+    border: 1px solid var(--noire-cream);
+}
+
+.noire-badge-top {
+    position: absolute;
+    top: -11px;
+    right: 20px;
+    background-color: var(--noire-cream);
+    color: var(--noire-black);
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 3px 10px;
+}
+
+.noire-price {
+    font-size: 2rem;
+    color: var(--noire-cream);
+}
+
+.noire-list li {
+    margin-bottom: 8px;
+}
+
+/* BORANG TEMPAHAN (WARM CREAM SECTION) */
+.noire-cream-section {
+    background-color: var(--noire-cream);
+    color: var(--noire-black);
+}
+
+.noire-form-wrapper {
+    background-color: var(--noire-white);
+    border: 1px solid #dcd7cc;
+}
+
+.noire-label {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #333;
+}
+
+.noire-input {
+    border-radius: 0;
+    border: 1px solid #ccc6ba;
+    font-size: 0.85rem;
+    padding: 0.6rem 0.8rem;
+}
+
+.noire-input:focus {
+    border-color: var(--noire-black);
+    box-shadow: none;
+}
+
+.noire-total-bar {
+    background-color: var(--noire-black);
+}
+
+.noire-total-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    color: var(--noire-cream);
+}
+
+.noire-alert {
+    background-color: var(--noire-white);
+    border: 1px solid var(--noire-black);
+    border-radius: 0;
+    color: var(--noire-black);
+    font-size: 0.82rem;
+}
+
+/* INPUT GELAP (MODAL & ULASAN) */
+.noire-dark-input {
+    background-color: #111110;
+    border: 1px solid #3a3a36;
+    color: var(--noire-white);
+    border-radius: 0;
+    font-size: 0.85rem;
+}
+
+.noire-dark-input:focus {
+    background-color: #161614;
+    border-color: var(--noire-cream);
+    color: var(--noire-white);
+    box-shadow: none;
+}
+
+/* KAD ULASAN PELANGGAN */
+.review-card {
+    background-color: var(--noire-charcoal);
+    border-left: 2px solid var(--noire-taupe);
+    padding: 1.25rem;
+}
+
+.review-stars {
+    color: #d4c89e;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+/* FOOTER & MODAL */
+.noire-footer {
+    background-color: #090908;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.noire-pills .nav-link {
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+    color: var(--noire-white);
+}
+
+.noire-pills .nav-link.active {
+    background-color: var(--noire-cream);
+    color: var(--noire-black);
+}
+
+/* PEMAIN MUZIK MINIMALIS */
+.music-player-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1050;
+    background-color: rgba(15, 15, 14, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.equalizer {
+    display: flex;
+    align-items: flex-end;
+    height: 12px;
+    width: 12px;
+    gap: 2px;
+}
+
+.equalizer span {
+    display: block;
+    width: 2px;
+    height: 4px;
+    background-color: var(--noire-cream);
+}
+
+.equalizer.playing span:nth-child(1) { animation: eqBounce 0.6s infinite ease-in-out; }
+.equalizer.playing span:nth-child(2) { animation: eqBounce 0.4s infinite ease-in-out 0.2s; }
+.equalizer.playing span:nth-child(3) { animation: eqBounce 0.7s infinite ease-in-out 0.1s; }
+
+@keyframes eqBounce {
+    0%, 100% { height: 3px; }
+    50% { height: 12px; }
+}
+
+/* TAMBAH DI SINI (PALING BAWAH) */
+.noire-nav-links .nav-link.active-nav {
+    color: var(--noire-white) !important;
+    border-bottom: 1px solid var(--noire-cream);
+    padding-bottom: 4px;
+}

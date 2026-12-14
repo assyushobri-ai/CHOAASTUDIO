@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHOAASTUDIO | Pakej &amp; Statistik Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar Multi-Page -->
+    <nav class="navbar navbar-expand-lg sticky-top noire-navbar py-3">
+        <div class="container-fluid px-lg-5">
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#noireNav">
+                <i class="bi bi-list fs-3"></i>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-between align-items-center" id="noireNav">
+                <ul class="navbar-nav gap-lg-4 text-uppercase noire-nav-links">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Utama</a></li>
+                    <li class="nav-item"><a class="nav-link active-nav" href="gallery.html">Pakej &amp; Statistik</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Tempahan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reviews.html">Ulasan &amp; Hubungi</a></li>
+                </ul>
+
+                <a class="navbar-brand mx-auto my-2 my-lg-0 noire-brand" href="index.html">
+                    C H O A A S T U D I O
+                </a>
+
+                <div class="d-flex align-items-center gap-3" id="nav-auth-section">
+                    <span id="user-greeting" class="noire-greeting d-none"></span>
+                    <button class="btn btn-link text-decoration-none noire-link-btn p-0" id="btn-login-modal" data-bs-toggle="modal" data-bs-target="#authModal">LOG MASUK</button>
+                    <button class="btn btn-noire-box" id="btn-signup-modal" data-bs-toggle="modal" data-bs-target="#authModal">DAFTAR AKAUN</button>
+                    <button class="btn btn-outline-light btn-sm rounded-0 px-3 d-none" style="font-size: 0.65rem; letter-spacing: 2px;" id="btn-logout">KELUAR</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Halaman Pakej -->
+    <header class="noire-dark-section py-5 border-bottom border-secondary text-center">
+        <div class="container py-3">
+            <p class="noire-kicker mb-2">KADAR &amp; ANALITIK STUDIO</p>
+            <h1 class="noire-section-title text-white display-5">Koleksi Pakej &amp; Statistik Pilihan</h1>
+            <p class="small text-white opacity-75 mx-auto mt-2" style="max-width: 600px;">
+                Pilih pakej fotografi yang bersesuaian dengan bilangan ahli keluarga atau kumpulan anda, dan lihat trend pilihan latar belakang terkini di ChoaaStudio.
+            </p>
+        </div>
+    </header>
+
+    <!-- Bahagian 3 Pakej Studio (Termasuk >10 Orang) -->
+    <section class="noire-dark-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Pakej 1 -->
+                <div class="col-md-4">
+                    <div class="noire-pkg-box h-100 p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-baseline border-bottom border-secondary pb-3 mb-3">
+                            <span class="noire-kicker">1 – 2 ORANG</span>
+                            <span class="noire-price">RM 150</span>
+                        </div>
+                        <h3 class="noire-card-heading fs-3 mb-2">Solo &amp; Intimate Duo</h3>
+                        <p class="small text-white opacity-75 mb-4">Potret peribadi, konvokesyen individu atau pasangan.</p>
+                        <ul class="list-unstyled small text-white opacity-75 flex-grow-1 noire-list">
+                            <li>— Sesi studio selama 45 minit</li>
+                            <li>— 15 keping gambar suntingan halus</li>
+                            <li>— Semua salinan asal (Google Drive)</li>
+                            <li>— 1 pilihan set latar belakang</li>
+                        </ul>
+                        <button class="btn btn-noire-box w-100 mt-3 select-pkg-redirect" data-pkg="Pakej Solo & Duo (1-2 Orang)">PILIH &amp; TEMPAH</button>
+                    </div>
+                </div>
+
+                <!-- Pakej 2 -->
+                <div class="col-md-4">
+                    <div class="noire-pkg-box featured-pkg-box h-100 p-4 d-flex flex-column position-relative">
+                        <span class="noire-badge-top">PALING DIGEMARI</span>
+                        <div class="d-flex justify-content-between align-items-baseline border-bottom border-secondary pb-3 mb-3">
+                            <span class="noire-kicker">3 – 9 ORANG</span>
+                            <span class="noire-price">RM 250</span>
+                        </div>
+                        <h3 class="noire-card-heading fs-3 mb-2">Keluarga &amp; Rakan</h3>
+                        <p class="small text-white opacity-75 mb-4">Sesuai untuk potret keluarga kecil, raya atau sahabat.</p>
+                        <ul class="list-unstyled small text-white opacity-75 flex-grow-1 noire-list">
+                            <li>— Sesi studio selama 1 jam</li>
+                            <li>— 30 keping gambar suntingan halus</li>
+                            <li>— Semua gambar asal resolusi tinggi</li>
+                            <li>— Percuma penggunaan props &amp; kerusi studio</li>
+                        </ul>
+                        <button class="btn btn-noire-solid w-100 mt-3 select-pkg-redirect" data-pkg="Pakej Keluarga & Rakan (3-9 Orang)">PILIH &amp; TEMPAH</button>
+                    </div>
+                </div>
+
+                <!-- Pakej 3 (> 10 Orang) -->
+                <div class="col-md-4">
+                    <div class="noire-pkg-box h-100 p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-baseline border-bottom border-secondary pb-3 mb-3">
+                            <span class="noire-kicker">10 – 25+ ORANG</span>
+                            <span class="noire-price">RM 450</span>
+                        </div>
+                        <h3 class="noire-card-heading fs-3 mb-2">Grand Gathering (&gt;10 Pax)</h3>
+                        <p class="small text-white opacity-75 mb-4">Khas untuk keluarga besar, korporat atau reunion (&gt;10 orang).</p>
+                        <ul class="list-unstyled small text-white opacity-75 flex-grow-1 noire-list">
+                            <li>— Sesi studio eksklusif 1 jam 30 minit</li>
+                            <li>— 50 keping gambar suntingan halus</li>
+                            <li>— Pencahayaan pentas berkumpulan</li>
+                            <li>— 2 Jurugambar bertugas serentak</li>
+                        </ul>
+                        <button class="btn btn-noire-box w-100 mt-3 select-pkg-redirect" data-pkg="Pakej Kumpulan Besar (>10 Orang)">PILIH PAKEJ BESAR</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Table Perbandingan & Graf Analitik -->
+    <section class="noire-cream-section py-5">
+        <div class="container py-4">
+            <div class="row g-5 align-items-stretch">
+                <!-- TABLE PERBANDINGAN -->
+                <div class="col-lg-6">
+                    <div class="noire-form-wrapper p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <p class="noire-kicker text-dark mb-1">JADUAL SPESIFIKASI</p>
+                            <h3 class="noire-card-heading text-dark fs-3 mb-3">Perbandingan Terperinci Pakej</h3>
+                            <div class="table-responsive">
+                                <table class="table table-bordered border-dark align-middle text-center mb-0" style="font-size: 0.8rem;">
+                                    <thead class="table-dark" style="letter-spacing: 1px; font-size: 0.7rem;">
+                                        <tr>
+                                            <th class="text-start">CIRI-CIRI</th>
+                                            <th>SOLO / DUO</th>
+                                            <th>KELUARGA</th>
+                                            <th>GRAND (&gt;10)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="text-start fw-semibold">Kapasiti Pax</td>
+                                            <td>1 – 2 Orang</td>
+                                            <td>3 – 9 Orang</td>
+                                            <td>10 – 25+ Orang</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-start fw-semibold">Tempoh Sesi</td>
+                                            <td>45 Minit</td>
+                                            <td>1 Jam</td>
+                                            <td>1 Jam 30 Minit</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-start fw-semibold">Gambar Edited</td>
+                                            <td>15 Keping</td>
+                                            <td>30 Keping</td>
+                                            <td>50 Keping</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-start fw-semibold">Bil. Jurugambar</td>
+                                            <td>1 Orang</td>
+                                            <td>1 Orang</td>
+                                            <td>2 Orang</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-start fw-semibold">Softcopy Asal</td>
+                                            <td><i class="bi bi-check-lg"></i></td>
+                                            <td><i class="bi bi-check-lg"></i></td>
+                                            <td><i class="bi bi-check-lg"></i></td>
+                                        </tr>
+                                        <tr class="table-secondary fw-bold">
+                                            <td class="text-start">KADAR HARGA</td>
+                                            <td>RM 150</td>
+                                            <td>RM 250</td>
+                                            <td>RM 450</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <p class="small text-muted mt-3 mb-0">* Semua pakej termasuk akses muat turun pantas melalui Google Drive dalam tempoh 48 jam.</p>
+                    </div>
+                </div>
+
+                <!-- GRAF INTERAKTIF (CHART.JS) -->
+                <div class="col-lg-6">
+                    <div class="noire-pkg-box p-4 h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <p class="noire-kicker mb-1">GRAF POPULARITI SET</p>
+                                    <h3 class="noire-card-heading fs-3 mb-0">Statistik Pilihan Latar Belakang</h3>
+                                </div>
+                                <span class="noire-price-tag">LIVE DATA</span>
+                            </div>
+                            <div class="chart-container position-relative" style="height: 250px; width: 100%;">
+                                <canvas id="studioChart"></canvas>
+                            </div>
+                        </div>
+                        <p class="small text-white opacity-75 mt-3 mb-0">
+                            * Graf dikemas kini secara automatik berdasarkan rekod tempahan pelanggan di halaman Tempahan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="noire-footer text-center py-5">
+        <div class="container">
+            <h4 class="noire-brand mb-3">C H O A A S T U D I O</h4>
+            <p class="small text-white opacity-75 mb-3">Lot 12A, Plaza Kreatif, Seksyen 7, 40000 Shah Alam, Selangor</p>
+            <div class="d-flex justify-content-center gap-4 mb-4">
+                <a href="index.html" class="text-white opacity-75 text-decoration-none small">UTAMA</a>
+                <a href="gallery.html" class="text-white opacity-75 text-decoration-none small">PAKEJ</a>
+                <a href="booking.html" class="text-white opacity-75 text-decoration-none small">TEMPAHAN</a>
+                <a href="reviews.html" class="text-white opacity-75 text-decoration-none small">ULASAN</a>
+            </div>
+            <p class="mb-0" style="font-size: 0.65rem; letter-spacing: 2px; color: #777;">&copy; 2026 CHOAASTUDIO. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- Pemain Muzik Terapung -->
+    <div class="music-player-widget px-3 py-2 d-flex align-items-center gap-2">
+        <div class="equalizer" id="equalizer"><span></span><span></span><span></span></div>
+        <div class="music-info me-1">
+            <div class="text-white fw-medium" style="font-size: 0.68rem; letter-spacing: 1px;" id="track-title">Noire Piano Mood</div>
+            <div class="text-white opacity-50" style="font-size: 0.58rem;" id="track-status">Klik Play</div>
+        </div>
+        <button class="btn btn-sm text-white p-1" id="btn-play-pause"><i class="bi bi-play-fill fs-6" id="play-pause-icon"></i></button>
+        <button class="btn btn-sm text-white p-1" id="btn-next-track"><i class="bi bi-skip-forward-fill fs-6"></i></button>
+    </div>
+
+    <!-- Modal Auth -->
+    <div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-0 border border-secondary bg-dark text-white">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title noire-brand fs-5">C H O A A S T U D I O</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <ul class="nav nav-pills nav-fill mb-4 noire-pills">
+                        <li class="nav-item"><button class="nav-link active rounded-0" id="tab-login" data-bs-toggle="pill" data-bs-target="#form-login-pane">LOG MASUK</button></li>
+                        <li class="nav-item"><button class="nav-link rounded-0" id="tab-signup" data-bs-toggle="pill" data-bs-target="#form-signup-pane">DAFTAR AKAUN</button></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="form-login-pane">
+                            <form id="login-form">
+                                <div class="mb-3"><label class="form-label noire-kicker">EMEL</label><input type="email" id="login-email" class="form-control noire-dark-input" required></div>
+                                <div class="mb-3"><label class="form-label noire-kicker">KATA LALUAN</label><input type="password" id="login-password" class="form-control noire-dark-input" required></div>
+                                <button type="submit" class="btn btn-noire-solid w-100 py-2">LOG MASUK</button>
+                            </form>
+                        </div>
+                        <div class="tab-pane fade" id="form-signup-pane">
+                            <form id="signup-form">
+                                <div class="mb-3"><label class="form-label noire-kicker">NAMA PENUH</label><input type="text" id="signup-name" class="form-control noire-dark-input" required></div>
+                                <div class="mb-3"><label class="form-label noire-kicker">EMEL</label><input type="email" id="signup-email" class="form-control noire-dark-input" required></div>
+                                <div class="mb-3"><label class="form-label noire-kicker">KATA LALUAN</label><input type="password" id="signup-password" class="form-control noire-dark-input" required></div>
+                                <button type="submit" class="btn btn-noire-solid w-100 py-2">DAFTAR AKAUN</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

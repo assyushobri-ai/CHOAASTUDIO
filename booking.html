@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHOAASTUDIO | Tempahan Sesi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar Multi-Page -->
+    <nav class="navbar navbar-expand-lg sticky-top noire-navbar py-3">
+        <div class="container-fluid px-lg-5">
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#noireNav">
+                <i class="bi bi-list fs-3"></i>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-between align-items-center" id="noireNav">
+                <ul class="navbar-nav gap-lg-4 text-uppercase noire-nav-links">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Utama</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Pakej &amp; Statistik</a></li>
+                    <li class="nav-item"><a class="nav-link active-nav" href="booking.html">Tempahan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reviews.html">Ulasan &amp; Hubungi</a></li>
+                </ul>
+
+                <a class="navbar-brand mx-auto my-2 my-lg-0 noire-brand" href="index.html">
+                    C H O A A S T U D I O
+                </a>
+
+                <div class="d-flex align-items-center gap-3" id="nav-auth-section">
+                    <span id="user-greeting" class="noire-greeting d-none"></span>
+                    <button class="btn btn-link text-decoration-none noire-link-btn p-0" id="btn-login-modal" data-bs-toggle="modal" data-bs-target="#authModal">LOG MASUK</button>
+                    <button class="btn btn-noire-box" id="btn-signup-modal" data-bs-toggle="modal" data-bs-target="#authModal">DAFTAR AKAUN</button>
+                    <button class="btn btn-outline-light btn-sm rounded-0 px-3 d-none" style="font-size: 0.65rem; letter-spacing: 2px;" id="btn-logout">KELUAR</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seksyen 1: Pilihan 4 Latar Belakang Gaya "gallery" -->
+    <section id="gallery-bg-section" class="noire-taupe-section position-relative py-5 overflow-hidden">
+        <div class="giant-watermark-text" aria-hidden="true">gallery</div>
+
+        <div class="container position-relative z-2 py-3">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5">
+                <div>
+                    <p class="noire-kicker mb-1">LANGKAH 01 / SET STUDIO</p>
+                    <h1 class="noire-section-title text-white mb-0">Pilih Latar Belakang (Background)</h1>
+                </div>
+                <p class="text-white opacity-75 small mb-0 mt-2 mt-md-0">Klik pada salah satu bingkai di bawah untuk memilih set penggambaran</p>
+            </div>
+
+            <div class="row g-4 align-items-center" id="background-options">
+                <!-- Background 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="noire-bg-card selected" data-bg="Minimalist Noir & Shadow" data-price="0">
+                        <div class="noire-img-box">
+                            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Minimalist Shadow">
+                        </div>
+                        <div class="pt-3">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5 class="noire-card-heading mb-0">Minimalist Ivory</h5>
+                                <span class="noire-price-tag">TERMASUK</span>
+                            </div>
+                            <p class="small text-white opacity-75 mt-1 mb-0">Pencahayaan lembut &amp; bayang artistik untuk potret abadi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Background 2 -->
+                <div class="col-md-6 col-lg-3 mt-lg-5">
+                    <div class="noire-bg-card" data-bg="Vintage Warm Heritage" data-price="30">
+                        <div class="noire-img-box">
+                            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=80" alt="Vintage Heritage">
+                        </div>
+                        <div class="pt-3">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5 class="noire-card-heading mb-0">Vintage Heritage</h5>
+                                <span class="noire-price-tag">+ RM 30</span>
+                            </div>
+                            <p class="small text-white opacity-75 mt-1 mb-0">Tona kayu gelap &amp; klasik dengan nuansa sinematik.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Background 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="noire-bg-card" data-bg="Moody Monochrome Noir" data-price="50">
+                        <div class="noire-img-box">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Moody Monochrome">
+                        </div>
+                        <div class="pt-3">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5 class="noire-card-heading mb-0">Monochrome Noir</h5>
+                                <span class="noire-price-tag">+ RM 50</span>
+                            </div>
+                            <p class="small text-white opacity-75 mt-1 mb-0">Kontras hitam putih dramatik gaya majalah fesyen.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Background 4 -->
+                <div class="col-md-6 col-lg-3 mt-lg-5">
+                    <div class="noire-bg-card" data-bg="Warm Golden Hour Drapes" data-price="30">
+                        <div class="noire-img-box">
+                            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=600&q=80" alt="Warm Drapes">
+                        </div>
+                        <div class="pt-3">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h5 class="noire-card-heading mb-0">Warm Editorial</h5>
+                                <span class="noire-price-tag">+ RM 30</span>
+                            </div>
+                            <p class="small text-white opacity-75 mt-1 mb-0">Pancaran cahaya keemasan lembut untuk keluarga &amp; pasangan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen 2: Borang Tempahan & Rekod -->
+    <section id="booking-section" class="noire-cream-section py-5">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-4">
+                        <p class="noire-kicker text-dark mb-1">LANGKAH 02 / BUTIRAN SESI</p>
+                        <h2 class="noire-section-title text-dark">Lengkapkan Borang Tempahan</h2>
+                    </div>
+
+                    <div id="login-alert" class="alert noire-alert text-center mb-4" role="alert">
+                        Sila <strong>LOG MASUK</strong> atau <strong>DAFTAR AKAUN</strong> terlebih dahulu untuk mengesahkan tempahan anda.
+                    </div>
+
+                    <div class="noire-form-wrapper p-4 p-md-5">
+                        <form id="booking-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label noire-label">Pakej Pilihan</label>
+                                    <select id="book-package" class="form-select noire-input" required>
+                                        <option value="Pakej Solo & Duo (1-2 Orang)" data-price="150">Solo &amp; Intimate Duo (1-2 Orang) — RM 150</option>
+                                        <option value="Pakej Keluarga & Rakan (3-9 Orang)" data-price="250" selected>Keluarga &amp; Rakan (3-9 Orang) — RM 250</option>
+                                        <option value="Pakej Kumpulan Besar (>10 Orang)" data-price="450">Grand Gathering (&gt;10 Orang) — RM 450</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label noire-label">Latar Belakang Dipilih</label>
+                                    <input type="text" id="selected-bg-input" class="form-control noire-input" value="Minimalist Noir & Shadow (Termasuk Pakej)" readonly>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label noire-label">Nama Penuh</label>
+                                    <input type="text" id="book-name" class="form-control noire-input" placeholder="Nama anda" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label noire-label">No. WhatsApp</label>
+                                    <input type="tel" id="book-phone" class="form-control noire-input" placeholder="012-3456789" required>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label class="form-label noire-label">Tarikh Sesi</label>
+                                    <input type="date" id="book-date" class="form-control noire-input" required>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label class="form-label noire-label">Slot Masa</label>
+                                    <select id="book-time" class="form-select noire-input" required>
+                                        <option value="">Pilih Masa...</option>
+                                        <option value="10:00 AM - 11:30 AM">10:00 AM – 11:30 AM</option>
+                                        <option value="12:00 PM - 01:30 PM">12:00 PM – 01:30 PM</option>
+                                        <option value="02:30 PM - 04:00 PM">02:30 PM – 04:00 PM</option>
+                                        <option value="04:30 PM - 06:00 PM">04:30 PM – 06:00 PM</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label class="form-label noire-label">Bilangan Pax</label>
+                                    <input type="number" id="book-pax-count" class="form-control noire-input" min="1" max="50" value="4" required>
+                                </div>
+
+                                <div class="col-12 mt-3">
+                                    <label class="form-label noire-label">Servis Tambahan</label>
+                                    <div class="d-flex flex-wrap gap-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input addon-checkbox" type="checkbox" value="120" id="addon-mua" data-label="Solekan (MUA)">
+                                            <label class="form-check-label small" for="addon-mua">Jurusolek Profesional / MUA (+ RM 120)</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input addon-checkbox" type="checkbox" value="80" id="addon-time" data-label="Ekstra 30 Minit">
+                                            <label class="form-check-label small" for="addon-time">Tambahan Masa 30 Minit (+ RM 80)</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mt-4">
+                                    <div class="noire-total-bar d-flex justify-content-between align-items-center p-3">
+                                        <span class="noire-label text-white mb-0">ANGGARAN JUMLAH KESELURUHAN</span>
+                                        <span class="noire-total-price" id="total-price-display">RM 250</span>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mt-3">
+                                    <button type="submit" class="btn btn-noire-dark-solid w-100 py-3">SAHKAN TEMPAHAN SEKARANG</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Jadual Rekod Tempahan -->
+                    <div id="my-bookings-section" class="mt-5 d-none">
+                        <h4 class="noire-section-title fs-4 text-dark mb-3">Rekod Tempahan Anda</h4>
+                        <div class="table-responsive bg-white border border-dark p-3">
+                            <table class="table align-middle mb-0">
+                                <thead class="table-dark">
+                                    <tr style="font-size: 0.7rem; letter-spacing: 1.5px;">
+                                        <th>PAKEJ &amp; LATAR</th>
+                                        <th>TARIKH &amp; MASA</th>
+                                        <th>PAX</th>
+                                        <th>JUMLAH</th>
+                                        <th>STATUS</th>
+                                        <th>TINDAKAN</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="bookings-table-body"></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="noire-footer text-center py-5">
+        <div class="container">
+            <h4 class="noire-brand mb-3">C H O A A S T U D I O</h4>
+            <p class="small text-white opacity-75 mb-3">Lot 12A, Plaza Kreatif, Seksyen 7, 40000 Shah Alam, Selangor</p>
+            <div class="d-flex justify-content-center gap-4 mb-4">
+                <a href="index.html" class="text-white opacity-75 text-decoration-none small">UTAMA</a>
+                <a href="gallery.html" class="text-white opacity-75 text-decoration-none small">PAKEJ</a>
+                <a href="booking.html" class="text-white opacity-75 text-decoration-none small">TEMPAHAN</a>
+                <a href="reviews.html" class="text-white opacity-75 text-decoration-none small">ULASAN</a>
+            </div>
+            <p class="mb-0" style="font-size: 0.65rem; letter-spacing: 2px; color: #777;">&copy; 2026 CHOAASTUDIO. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- Pemain Muzik Terapung -->
+    <div class="music-player-widget px-3 py-2 d-flex align-items-center gap-2">
+        <div class="equalizer" id="equalizer"><span></span><span></span><span></span></div>
+        <div class="music-info me-1">
+            <div class="text-white fw-medium" style="font-size: 0.68rem; letter-spacing: 1px;" id="track-title">Noire Piano Mood</div>
+            <div class="text-white opacity-50" style="font-size: 0.58rem;" id="track-status">Klik Play</div>
+        </div>
+        <button class="btn btn-sm text-white p-1" id="btn-play-pause"><i class="bi bi-play-fill fs-6" id="play-pause-icon"></i></button>
+        <button class="btn btn-sm text-white p-1" id="btn-next-track"><i class="bi bi-skip-forward-fill fs-6"></i></button>
+    </div>
+
+    <!-- Modal Auth -->
+    <div class="modal fade" id="authModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-0 border border-secondary bg-dark text-white">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title noire-brand fs-5">C H O A A S T U D I O</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <ul class="nav nav-pills nav-fill mb-4 noire-pills">
+                        <li class="nav-item"><button class="nav-link active rounded-0" id="tab-login" data-bs-toggle="pill" data-bs-target="#form-login-pane">LOG MASUK</button></li>
+                        <li class="nav-item"><button class="nav-link rounded-0" id="tab-signup" data-bs-toggle="pill" data-bs-target="#form-signup-pane">DAFTAR AKAUN</button></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div class="tab-pane fade show active" id="form-login-pane">
+                            <form id="login-form">
+                                <div class="mb-3"><label class="form-label noire-kicker">EMEL</label><input type="email" id="login-email" class="form-control noire-dark-input" required></div>
+                                <div class="mb-3"><label class="form-label noire-kicker">KATA LALUAN</label><input type="password" id="login-password" class="form-control noire-dark-input" required></div>
+                                <button type="submit" class="btn btn-noire-solid w-100 py-2">LOG MASUK</button>
+                            </form>
+                        </div>
+                        <div class="tab-pane fade" id="form-signup-pane">
+                            <form id="signup-form">
+                                <div class="mb-3"><label class="form-label noire-kicker">NAMA PENUH</label><input type="text" id="signup-name" class="form-control noire-dark-input" required></div>
+                                <div class="mb-3"><label class="form-label noire-kicker">EMEL</label><input type="email" id="signup-email" class="form-control noire-dark-input" required></div>
+                                <div class="mb-3"><label class="form-label noire-kicker">KATA LALUAN</label><input type="password" id="signup-password" class="form-control noire-dark-input" required></div>
+                                <button type="submit" class="btn btn-noire-solid w-100 py-2">DAFTAR AKAUN</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
